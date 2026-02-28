@@ -1,0 +1,4 @@
+interface:
+  display_name: "Novel File Workflow"
+  short_description: "Continue novel chapters from file context"
+  default_prompt: "Use $novel-file-workflow to read project context files and continue writing Chapter N into the chapter draft path."
